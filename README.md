@@ -1,5 +1,7 @@
 # Gen AI learning
 
+> **This is just the beginning!** More updates are on the way, including a **full-fledged hybrid chatbot**.
+
 Small Python examples for learning LangChain, from sending a single prompt to building a chatbot that answers questions about PDFs. The examples run independently in a terminal or through Streamlit.
 
 ## Run your first chatbot
