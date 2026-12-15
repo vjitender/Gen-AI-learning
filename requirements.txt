@@ -1,0 +1,27 @@
+# Core and LLM providers
+langchain
+langchain-core
+langchain-openai
+langchain-groq
+langchain-google-genai
+langchain-mistralai
+python-dotenv
+
+# RAG and document processing
+langchain-community
+langchain-chroma
+chromadb>=1
+langchain-text-splitters
+faiss-cpu
+pdfplumber
+
+# AI agents and MCP
+langgraph
+mcp[cli]
+langchain-mcp-adapters
+
+# Application and API development
+streamlit
+fastapi
+uvicorn
+pydantic
