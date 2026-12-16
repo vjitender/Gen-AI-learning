@@ -30,6 +30,18 @@ python -m streamlit run chatmodels/streamlit_chatbot.py
 
 Open the local URL printed by Streamlit and ask a question. For terminal chat, run `python chatmodels/chatbot.py` and type `exit` to finish.
 
+## Try LangChain runnables
+
+Runnables are steps you can connect with the `|` operator. Each step passes its output to the next. These examples use `GOOGLE_API_KEY` and print their results in the terminal.
+
+| Pattern | Command | What happens |
+| --- | --- | --- |
+| Sequence | `python runnables/runnable_sequesce.py` | A prompt asks Gemini to translate “Hello, how are you?” into Spanish. A parser extracts the translated text. |
+| Parallel | `python runnables/parallel_runnables.py` | Two independent calls receive the same request to sum even numbers. One generates Python code and the other explains the task. |
+| Passthrough | `python runnables/runnable_passthrough.py` | Gemini generates code first. One branch keeps that code unchanged while the other asks Gemini to explain it. |
+
+Compare the last two scripts to see what the explanation step receives. In the parallel example it receives the original request. In the passthrough example it receives the generated code.
+
 ## Ask questions about a PDF
 
 The retrieval-augmented generation (RAG) examples use OpenAI for embeddings and Google Gemini for answers. Set both API keys and install the PDF reader separately because it is missing from `requirements.txt`.
